@@ -1,0 +1,39 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>My Profile - IPS Academy</title>
+</head>
+
+<body>
+
+    <h1>IPS ACADEMY</h1>
+    <hr>
+
+    <h2>STUDENT PROFILE</h2>
+
+    <p><b>Computer Code:</b>
+        <span id="code"></span>
+    </p>
+
+    <p><b>College:</b> IPS Academy, Indore</p>
+
+    <p><b>Course:</b> B.Tech</p>
+
+    <p><b>Branch:</b> Computer Science Engineering</p>
+
+    <br>
+
+    <a href="index.html">Logout</a>
+
+    <script>
+        let code = localStorage.getItem("computerCode");
+
+        document.getElementById("code").textContent =
+            code || "No computer code found";
+    </script>
+
+</body>
+</html>
